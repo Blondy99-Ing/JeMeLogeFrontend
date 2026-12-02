@@ -6,3 +6,11 @@ package-lock.json
 .vscode/
 .idea/
 vite.config.*s.*
+
+# Secrets and packaged backups
+.env
+.env.*
+!.env.example
+*.zip
+*.pem
+*.key
